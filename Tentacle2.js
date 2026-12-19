@@ -1,5 +1,5 @@
 // Tentacle2.js 
-// Matthew Carney (matthewcarney.net), Aug 2026
+// Matthew Carney (matthewcarney.net), Dec 2026
 
 let count = 400;
 let seed = 0.1;
